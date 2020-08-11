@@ -15,7 +15,7 @@ draw 10 random lines , the middle point in each line indicated in blue , while i
 <br><br>
 
 ## MultipleBouncingBallsAnimation.java
-animation with k balls with different sizes(as command line arguments), each ball will start in random location and take a random color, large ball -> small speed
+animation with k balls with different sizes(as command line arguments), <br>each ball will start in random location and take a random color, large ball -> small speed
 <img width="500px" height="350px" src="https://user-images.githubusercontent.com/69496372/89867501-f4294700-dbb9-11ea-98f9-4d2529db2fb3.gif"/>
 
 ## MultipleFramesBouncingBallsAnimation.java
